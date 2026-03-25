@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { useDispatch, useSelector } from 'react-redux';
-import { addItem } from '../store/CartSlice';
+import { addItem } from './CartSlice';
 import { ShoppingCart, Leaf, Home } from 'lucide-react';
 import CartItem from './CartItem';
 import './ProductList.css';
